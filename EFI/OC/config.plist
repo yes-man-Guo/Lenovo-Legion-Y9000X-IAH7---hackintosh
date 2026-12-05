@@ -1451,7 +1451,7 @@
 			<key>ProvideCurrentCpuInfo</key>
 			<true/>
 			<key>SetApfsTrimTimeout</key>
-			<integer>-1</integer>
+			<integer>0</integer>
 			<key>ThirdPartyDrives</key>
 			<false/>
 			<key>XhciPortLimit</key>
@@ -1672,7 +1672,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>keepsyms=1 gfxrst=4 -no_compat_check nvfb=1 nvaccel=1 nvfbheads=4 -nvkmsnosmooth amfi_get_out_of_my_way=0x1 amfi=0x80 ipc_control_port_options=0 nvrmacpibl=1 nvfbhidpi=1 -btlfxallowanyaddr -cirrusnodsp -sstdmiclayout=4</string>
+				<string>keepsyms=1 gfxrst=4 -no_compat_check nvfb=1 nvaccel=1 nvfbheads=4 -nvkmsnosmooth amfi_get_out_of_my_way=0x1 amfi=0x80 ipc_control_port_options=0 nvrmacpibl=1 nvfbhidpi=1 -btlfxallowanyaddr -cirrusnodsp -sstdmiclayout=4 -nvrmnobootscreen</string>
 				<key>csr-active-config</key>
 				<data>
 				QwoAAA==
